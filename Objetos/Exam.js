@@ -1,4 +1,4 @@
-export class Exam {
+class Exam {
     constructor(weight, correctAnswers) {
         this.weight = weight;
         this.correctAnswers = correctAnswers;
